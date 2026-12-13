@@ -13,6 +13,6 @@ A practical Python security lab demonstrating common vulnerabilities and defense
 
 ## Quick Start
     git clone https://github.com
-    cd ai-security-lab
+    cd AI-Security-Lab
     python3 demo_injection.py
     python3 demo_agent_guardrails.py
